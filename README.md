@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Banner animado em pixel art (assets/banner.gif) -->
-<img width="100%" src="assets/banner.gif" alt="Banner em pixel art: raio atingindo a barreira de energia do Doom" />
+<img width="100%" src="assets/banner.gif" alt="Vinicius Santos — Developer Backend: banner em pixel art com raio atingindo a barreira do Doom" />
 
 <br/>
 

@@ -1,157 +1,83 @@
-
 <div align="center">
 
-  <h1>Olá, eu sou o Vinícius Santos! 👋</h1>
+<!-- Banner (troque o src por um GIF seu, se quiser algo em pixel art igual ao da referência) -->
+<img
+  width="100%"
+  src="https://capsule-render.vercel.app/api?type=rect&color=0:2d1b4e,50:8e3b5a,100:f2994a&height=220&section=header&text=Ol%C3%A1%2C%20eu%20sou%20o%20Vin%C3%ADcius&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=Desenvolvedor%20Back-end%20em%20forma%C3%A7%C3%A3o&descSize=20&descAlignY=64&animation=fadeIn"
+  alt="Olá, eu sou o Vinícius"
+/>
 
-  <h3>Desenvolvedor Back-end | Banco de Dados</h3>
+<br/>
 
-  <p>🎓 Estudante de Engenharia de Software</p>
+<!-- Badges -->
+<img src="https://komarev.com/ghpvc/?username=ViniciusSantosbit&label=Visitas&color=4c1&style=flat" alt="Visitas" />
+<img src="https://img.shields.io/badge/dynamic/json?label=Repos&query=public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FViniciusSantosbit&color=4c1&style=flat" alt="Repositórios" />
+<img src="https://img.shields.io/github/followers/ViniciusSantosbit?label=Seguidores&color=4c1&style=flat" alt="Seguidores" />
 
-  <p>
-    <a href="https://github.com/ViniciusSantosbit">
-      <img src="https://komarev.com/ghpvc/?username=ViniciusSantosbit&color=bd93f9&style=for-the-badge&label=VISITAS+AO+PERFIL" alt="Visualizações do perfil"/>
-    </a>
-  </p>
+<br/><br/>
 
-  <hr>
+<!-- Sobre mim -->
+<p>
+  Sou estudante de Engenharia de Software 🎓 e desenvolvedor Back-end apaixonado por Banco de Dados 🗄️.
+  Gosto de aprender continuamente e de transformar problemas reais em soluções com código 💡.
+  Atualmente estou focado em <b>Java</b>, <b>Node.js</b> e <b>SQL</b> ⚙️, e construindo projetos como a
+  <a href="https://melonwalletplataform.vercel.app/">Melon Wallet</a> 🍈.
+</p>
 
-  <h2>📊 Estatísticas do GitHub</h2>
+<br/>
 
-  <p align="center">
-    <img
-      height="180"
-      src="https://github-stats-extended.vercel.app/api?username=ViniciusSantosbit&amp;show_icons=true&amp;theme=dracula&amp;include_all_commits=true&amp;hide_border=true"
-      alt="Estatísticas gerais"
-    />
-    <img
-      height="180"
-      src="https://github-stats-extended.vercel.app/api/top-langs/?username=ViniciusSantosbit&amp;layout=compact&amp;theme=dracula&amp;langs_count=8&amp;hide_border=true"
-      alt="Linguagens mais usadas"
-    />
-  </p>
+<!-- Tecnologias -->
+<h2>💻 Tecnologias</h2>
 
-  <br>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black" alt="C" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
 
-  <h2>🔥 Sequência de Contribuições</h2>
+<br/><br/>
 
-  <p align="center">
-    <img
-      width="65%"
-      src="https://streak-stats.demolab.com/?user=ViniciusSantosbit&amp;theme=dracula&amp;hide_border=true&amp;locale=pt_BR"
-      alt="Sequência de contribuições"
-    />
-  </p>
+<!-- Estatísticas -->
+<h2>📊 Minhas Estatísticas no GitHub</h2>
 
-  <br>
+<img
+  height="180"
+  src="https://github-stats-extended.vercel.app/api?username=ViniciusSantosbit&show_icons=true&include_all_commits=true&locale=pt-br&bg_color=141321&title_color=fe428e&icon_color=f8d847&text_color=ffffff"
+  alt="Estatísticas do GitHub"
+/>
+<img
+  height="180"
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=ViniciusSantosbit&layout=normal&langs_count=3&locale=pt-br&bg_color=141321&title_color=fe428e&text_color=ffffff"
+  alt="Linguagens mais usadas"
+/>
 
-  <h2>📈 Atividade dos Últimos 31 Dias</h2>
+<br/><br/>
 
-  <p align="center">
-    <img
-      width="100%"
-      src="https://github-readme-activity-graph.vercel.app/graph?username=ViniciusSantosbit&amp;theme=dracula&amp;hide_border=true&amp;area=true"
-      alt="Gráfico de atividade do GitHub"
-    />
-  </p>
+<img
+  src="https://streak-stats.demolab.com/?user=ViniciusSantosbit&theme=radical&locale=pt_BR"
+  alt="Sequência de contribuições"
+/>
 
-  <br>
+<br/><br/>
 
-  <h2>📉 Histórico de Contribuições</h2>
+<!-- Projetos -->
+<h2>🚀 Projetos</h2>
 
-  <p align="center">
-    <img
-      width="100%"
-      src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ViniciusSantosbit&amp;theme=dracula"
-      alt="Histórico de contribuições"
-    />
-  </p>
+<a href="https://melonwalletplataform.vercel.app/">
+  <img src="https://img.shields.io/badge/Melon_Wallet-2ECC71?style=flat&logo=googlewallet&logoColor=white" alt="Melon Wallet" />
+</a>
 
-  <br>
+<br/><br/>
 
-  <h2>📊 Análise de Linguagens e Commits</h2>
+<!-- Contato -->
+<h2>🌐 Conecte-se Comigo</h2>
 
-  <p align="center">
-    <img
-      height="200"
-      src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ViniciusSantosbit&amp;theme=dracula"
-      alt="Linguagens por repositório"
-    />
-    <img
-      height="200"
-      src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ViniciusSantosbit&amp;theme=dracula"
-      alt="Linguagens por commits"
-    />
-  </p>
-
-  <br>
-
-  <h2>⏰ Horários de Produtividade</h2>
-
-  <p align="center">
-    <img
-      height="220"
-      src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ViniciusSantosbit&amp;theme=dracula&amp;timeZone=America%2FSao_Paulo"
-      alt="Horários de produtividade"
-    />
-  </p>
-
-  <br>
-
-  <h2>🏆 Conquistas no GitHub</h2>
-
-  <p align="center">
-    <img
-      width="100%"
-      src="https://github-profile-trophy.vercel.app/?username=ViniciusSantosbit&amp;theme=dracula&amp;no-frame=true&amp;no-bg=true&amp;margin-w=10"
-      alt="Troféus do GitHub"
-    />
-  </p>
-
-  <br>
-
-  <hr>
-
-  <h2>💻 Minhas Tecnologias</h2>
-
-  <p align="center">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="45" alt="Java" />
-    &nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="45" alt="JavaScript" />
-    &nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="45" alt="React" />
-    &nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="45" alt="MySQL" />
-    &nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="45" alt="PostgreSQL" />
-    &nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="45" alt="Node.js" />
-    &nbsp;
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="45" alt="C" />
-  </p>
-
-  <br>
-
-  <hr>
-
-  <h2>🚀 Meus Projetos</h2>
-
-  <p>
-    <a href="https://melonwalletplataform.vercel.app/">
-      <img
-        src="https://img.shields.io/badge/Melon_Wallet-2ECC71?style=for-the-badge&amp;logo=googlewallet&amp;logoColor=white"
-        alt="Melon Wallet"
-      />
-    </a>
-  </p>
-
-  <br>
-
-  <h2>🌐 Conecte-se Comigo</h2>
-
-  <p>
-    <a href="https://github.com/ViniciusSantosbit">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
-    </a>
-  </p>
+<a href="https://github.com/ViniciusSantosbit">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
+</a>
 
 </div>

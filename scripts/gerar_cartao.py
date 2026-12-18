@@ -1,11 +1,13 @@
 """Gera o cartão estilo terminal (ASCII + informações) em assets/cartao-dark.svg e assets/cartao-light.svg.
 
 Uso:  python scripts/gerar_cartao.py
-Com a variável GITHUB_TOKEN definida (o workflow faz isso), também busca o total de commits do ano.
+Com a variável GITHUB_TOKEN definida (o workflow faz isso), as chamadas à API têm limite maior.
 Só usa a biblioteca padrão do Python.
 """
 import json
 import os
+import re
+import urllib.error
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 from html import escape
@@ -19,41 +21,52 @@ TOKEN = os.environ.get("GITHUB_TOKEN")
 
 
 # ---------------------------------------------------------------- GitHub API
-def _req(url, data=None):
+def _abrir(url):
     headers = {"Accept": "application/vnd.github+json", "User-Agent": "readme-card"}
     if TOKEN:
         headers["Authorization"] = f"Bearer {TOKEN}"
-    r = urllib.request.Request(url, data=data, headers=headers)
-    with urllib.request.urlopen(r, timeout=30) as resp:
+    return urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=30)
+
+
+def _req(url):
+    with _abrir(url) as resp:
         return json.load(resp)
+
+
+def _contar_commits(repo, desde):
+    """Commits do usuário num repositório desde a data dada (usa o cabeçalho Link para não baixar tudo)."""
+    url = (f"https://api.github.com/repos/{repo}/commits"
+           f"?author={USUARIO}&since={desde}&per_page=1")
+    try:
+        with _abrir(url) as resp:
+            dados = json.load(resp)
+            link = resp.headers.get("Link") or ""
+    except urllib.error.HTTPError as e:
+        if e.code == 409:  # repositório vazio
+            return 0
+        raise
+    m = re.search(r'[?&]page=(\d+)>; rel="last"', link)
+    return int(m.group(1)) if m else len(dados)
 
 
 def buscar_dados():
     user = _req(f"https://api.github.com/users/{USUARIO}")
-    estrelas, pagina = 0, 1
+    repos, pagina = [], 1
     while True:
-        repos = _req(f"https://api.github.com/users/{USUARIO}/repos?per_page=100&page={pagina}")
-        estrelas += sum(r["stargazers_count"] for r in repos)
-        if len(repos) < 100:
+        lote = _req(f"https://api.github.com/users/{USUARIO}/repos?per_page=100&page={pagina}")
+        repos += lote
+        if len(lote) < 100:
             break
         pagina += 1
+    estrelas = sum(r["stargazers_count"] for r in repos)
 
-    commits = None
-    if TOKEN:
-        ano = date.today().year
-        query = """query($login:String!,$from:DateTime!,$to:DateTime!){
-          user(login:$login){ contributionsCollection(from:$from,to:$to){
-            totalCommitContributions restrictedContributionsCount } } }"""
-        body = json.dumps({"query": query, "variables": {
-            "login": USUARIO,
-            "from": f"{ano}-01-01T00:00:00Z",
-            "to": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        }}).encode()
-        try:
-            c = _req("https://api.github.com/graphql", data=body)["data"]["user"]["contributionsCollection"]
-            commits = c["totalCommitContributions"] + c["restrictedContributionsCount"]
-        except Exception as e:  # não derruba o cartão se o GraphQL falhar
-            print("Aviso: não consegui buscar commits:", e)
+    # Commits do ano nos repositórios públicos do usuário
+    desde = f"{date.today().year}-01-01T00:00:00Z"
+    try:
+        commits = sum(_contar_commits(r["full_name"], desde) for r in repos)
+    except Exception as e:  # não derruba o cartão se a contagem falhar
+        print("Aviso: não consegui contar commits:", e)
+        commits = None
 
     return {
         "repos": user["public_repos"],

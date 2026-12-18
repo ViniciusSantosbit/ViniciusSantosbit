@@ -1,0 +1,34 @@
+name: Atualizar cartão do README
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # todo dia às 03:00 (horário de Brasília)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/gerar_cartao.py
+      - assets/ascii-*.txt
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Gerar cartão
+        run: python3 scripts/gerar_cartao.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Salvar alterações
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/cartao-dark.svg assets/cartao-light.svg
+          git diff --cached --quiet || git commit -m "Atualiza cartão do README"
+          git push

@@ -26,20 +26,37 @@
 
 <br/>
 
-<!-- Tecnologias -->
-<h2>💻 Tecnologias</h2>
-
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black" alt="C" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
+<!-- Cartão estilo terminal (gerado por scripts/gerar_cartao.py) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cartao-dark.svg" />
+  <img src="assets/cartao-light.svg" width="100%" alt="Vinícius Santos — retrato em ASCII e informações no estilo terminal" />
+</picture>
 
 <br/><br/>
+
+<!-- Skills -->
+<h2>🧑‍💻 Skills</h2>
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <h3>Frontend</h3>
+      <img src="https://skillicons.dev/icons?i=js,nodejs,ts,react,vite,css,html,vercel&perline=4" alt="JavaScript, Node.js, TypeScript, React, Vite, CSS, HTML, Vercel" />
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>Backend</h3>
+      <img src="https://skillicons.dev/icons?i=python,java,docker,supabase,postgres,ts&perline=4" alt="Python, Java, Docker, Supabase, PostgreSQL, TypeScript" />
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>Outros</h3>
+      <img src="https://skillicons.dev/icons?i=aws,linux,apple,postman&perline=4" alt="AWS, Linux, macOS, Postman" />
+      <br/>
+      <img src="assets/n8n.svg" width="48" alt="n8n" />
+    </td>
+  </tr>
+</table>
+
+<br/>
 
 <!-- Estatísticas -->
 <h2>📊 Minhas Estatísticas no GitHub</h2>
@@ -79,5 +96,13 @@
 <a href="https://github.com/ViniciusSantosbit">
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
 </a>
+
+<br/><br/>
+
+<!-- Cobrinha comendo as contribuições (gerada por .github/workflows/snake.yml) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ViniciusSantosbit/ViniciusSantosbit/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/ViniciusSantosbit/ViniciusSantosbit/output/github-snake.svg" width="100%" alt="Cobrinha comendo minhas contribuições do último ano" />
+</picture>
 
 </div>

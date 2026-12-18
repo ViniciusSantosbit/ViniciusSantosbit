@@ -1,14 +1,14 @@
 <div align="center">
 
-<!-- Banner animado em pixel art (assets/banner.gif) -->
-<img width="100%" src="assets/banner.gif" alt="Vinicius Santos — Developer Backend: banner em pixel art com raio atingindo a barreira do Doom" />
+<!-- Banner animado em pixel art (assets/banner-v2.gif) -->
+<img width="100%" src="assets/banner-v2.gif" alt="Vinicius Santos — Developer Backend: banner em pixel art com raio atingindo a barreira do Doom" />
 
 <br/>
 
 <!-- Badges -->
-<img src="https://komarev.com/ghpvc/?username=ViniciusSantosbit&label=Visitas&color=4c1&style=flat" alt="Visitas" />
+<img src="https://komarev.com/ghpvc/?username=ViniciusSantosbit&label=Visitas&color=brightgreen&style=flat" alt="Visitas" />
 <img src="https://img.shields.io/badge/dynamic/json?label=Repos&query=public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FViniciusSantosbit&color=4c1&style=flat" alt="Repositórios" />
-<img src="https://img.shields.io/github/followers/ViniciusSantosbit?label=Seguidores&color=4c1&style=flat" alt="Seguidores" />
+<img src="https://img.shields.io/github/followers/ViniciusSantosbit?label=Seguidores&color=4c1&style=flat&cacheSeconds=3600" alt="Seguidores" />
 
 <br/><br/>
 

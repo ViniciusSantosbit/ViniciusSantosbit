@@ -1,11 +1,7 @@
 <div align="center">
 
-<!-- Banner (troque o src por um GIF seu, se quiser algo em pixel art igual ao da referência) -->
-<img
-  width="100%"
-  src="https://capsule-render.vercel.app/api?type=rect&color=0:2d1b4e,50:8e3b5a,100:f2994a&height=220&section=header&text=Ol%C3%A1%2C%20eu%20sou%20o%20Vin%C3%ADcius&fontSize=42&fontColor=ffffff&fontAlignY=42&desc=Desenvolvedor%20Back-end%20em%20forma%C3%A7%C3%A3o&descSize=20&descAlignY=64&animation=fadeIn"
-  alt="Olá, eu sou o Vinícius"
-/>
+<!-- Banner animado em pixel art (assets/banner.gif) -->
+<img width="100%" src="assets/banner.gif" alt="Banner em pixel art: raio atingindo a barreira de energia do Doom" />
 
 <br/>
 
